@@ -9,9 +9,3 @@ Welcome to the AdvCIS Summer Project wiki!
 4. Aug 15 - Draft report
 5. Sept 23 - Present
 
-# Teams
-
-Lead - Requirements - Jan 
-Sal+Mark Input Co-Ordination - Assist and work on Kantara Inputs
-Technical - Paul & Vitor 
-Privacy Agreement + Smart Contract - James + Scott
