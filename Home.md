@@ -1,12 +1,17 @@
 Welcome to the AdvCIS Summer Project wiki!
 
 
-For the summer project we have 5 milestones
+ 5 milestones
 
-1. Provide inputs 
-2. Mixer with Standards in decentralised space 
-3. Hack-Day
-4. Draft report
-5. Present - Sept 23
+1. July 10 - Provide inputs 
+2. July 15 - Mixer with Standards in decentralised space 
+3. July 20 - Hack-Day
+4. Aug 15 - Draft report
+5. Sept 23 - Present
 
-We will work on this project here. 
+# Teams
+
+Lead - Requirements - Jan 
+Sal+Mark Input Co-Ordination - Assist and work on Kantara Inputs
+Technical - Paul & Vitor 
+Privacy Agreement + Smart Contract - James + Scott
