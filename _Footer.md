@@ -1,0 +1,1 @@
+Advance consent information sharing through standardised notices and receipts.
