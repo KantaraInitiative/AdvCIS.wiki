@@ -6,4 +6,19 @@
 
 # Tasks
 
-* 
+
+
+To Do Section
+* update the Kantara - 
+* Hyperledger - check into their meeting - Anadia -
+* Hyperledger - RFC Admin - for July 10 - 
+* Map of the wiki
+* Map of Contributions and Output
+* Contributors 
+* Research Description
+
+
+
+
+
+ 
