@@ -8,3 +8,8 @@ Sal Discussed IPR and setup this project space and the process for this project 
 - we will make call schedule for teams for the tasks and work on this. 
 
 
+Meeting Notes - Sat 13 June, 2020 
+
+- 
+
+
