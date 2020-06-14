@@ -11,15 +11,15 @@ Here are the notes for the project, most recent are posted first
 
 12:05 - Introductions 
 
-12:10 - Jan - Presenting DLC Reference Implementation 
+12:10 - Presentation of DLC Reference Implementation 
 
 12:25 - Discussion 
 
-12:30 - George - Specifying with the DPV 
+12:30 - Specifying with the DPV 
 
 12:45 - Discussion 
 
-12:50 - Actions for creating Privacy Agreement 
+12:50 - Actions for creating a Privacy Agreement for a smart privacy contract
 
 
 **
