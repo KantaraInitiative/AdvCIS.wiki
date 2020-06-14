@@ -30,8 +30,20 @@ Post - Kantara Summer Project Wiki Page  and send email to the W3C DPV list 
 July 15 - Summer Project Mixer -  
 Aug - 15 - presenting an updated version of the DLC reference Implementation - representing the summer project - with a lot of room to get organised,  once we have a shared reference implementation,  supporting a technical work group and decentralised agenda amongst different efforts
 
-Meeting Notes - Sat 13 June, 2020 
+Meeting Notes - Mon June 15, 2020 
 
-- 
+12:00 PM Edt  Start - 
+
+12:05 - Introductions 
+
+12:10 - Jan - Presenting DLC Reference Implementation 
+
+12:25 - Discussion 
+
+12:30 - George - Specifying with the DPV 
+
+12:45 - Discussion 
+
+12:50 - Actions for creating Privacy Agreement 
 
 
