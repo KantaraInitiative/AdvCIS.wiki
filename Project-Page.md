@@ -15,7 +15,7 @@ Overview of the Need for Updates and Gaps in Current Efforts, covering AdvCIS Cu
 ISO 27560 WD1- Comments take into consideration 29184 and inputs to 1.2 that need to be considered here. - Review & Submit Comments on - July 10th comments ready by July 3rd - Draft for 20th of June -
 
 ### Workstream 3: Mark, Harsh, Vitor
-CR -1.2 Extends CR 1.1 to include Notice Receipt
+CR -1.2 Changes CR 1.1 to a Notice Receipt that can be used for consent based on current standards and regulation.
 
 CR -1.3  Notice Receipt for Explicit Consent
 
