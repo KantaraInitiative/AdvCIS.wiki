@@ -1,6 +1,6 @@
 # Deliverables and Input
 ## Project Members
-* Kantara N&C Project 
+* Kantara N&C Project : Sal
 * W3C DPV CG
 * Hyperledger DLC Spec
 * Decentralised Semantics WG - 
