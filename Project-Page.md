@@ -5,6 +5,12 @@
 * Hyperledger DLC Spec
 * Decentralised Semantics WG - 
 
+
+- Kantara N&C - working to support an extension for v2
+- W3C DPV CG - is workmen towards GA4GH consent vocabulary which is relevant to ISO WD1 27560
+- Hyperledger Aries RFC - updated to the Digital Ledger Consent Lifecycle is being edited 
+- 
+
 ## Project Goals and Outcome
 
 ### Team 1: Kantara: Mark, Anadi,  Actions
