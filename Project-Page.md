@@ -19,7 +19,7 @@ CR -1.2 Changes CR 1.1 to a Notice Receipt that can be used for consent, based o
 
 CR -1.3  Notice Receipt for Explicit Consent Type Extenstion to 1.2
 
-for Kantara ISI, and then LC and then publication as updated specifications-  review aim to Launch July 1st, consistent with comments to 1.
+for Kantara ISI, and then LC and then publication as updated specifications-  review aim to Launch July 1st, consistent with comments to 2.
 
 
 
