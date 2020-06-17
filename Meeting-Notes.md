@@ -9,17 +9,65 @@ Here are the notes for the project, most recent are posted first
 
 12:00 PM Edt  Start - 
 
+
 12:05 - Introductions 
 
-12:10 - Presentation of DLC Reference Implementation 
+
+12:10 -##  Presentation of DLC Reference Implementation 
+Three scenarios
+* Consent part - optional GA4GH
+* Code of Conduct --->(who is collecting the data and make sure that engagement with data and governance)
+1. The mechanism to notice that can be used as a badge.
+2. tied to audits and privacy by design is being followed.
+3. For ex At the end of form GA4GAH link you to it.
+4. Relationship to the privacy agreement. (links from 
+* Smart Contract: First two demonstration but SC is a framework that can be applied ( can be used for any type of legal document)
+
+https://github.com/hyperledger/aries-rfcs/blob/master/concepts/0167-data-consent-lifecycle/README.md
+
+
+Onboarding, DPV-based credential schema, Schema definition, Onboarding of individual not on BC
+Identify with JSON(readable text), Privacy agreement that a person makes.
+
+
+The first thing for notice -> risk(standardised)
+
+To check what credential is for---> privacy agreement. ( defined in the Purpose)
+
+
+
 
 12:25 - Discussion 
+http://www.commonaccord.org/index.php?action=source&file=G/Kantara/ConsentReceipt-GDPR/Demo/Example_DCI-CI-2020-06-12.md
+
+This also gives a consent that ties to legal documents in a graph. http://www.commonaccord.org/index.php?action=source&file=G/GA4GH/Demo/Geraldine_Graber_DE
+
+need to be specific before linking(July 15th).
+
+http://www.commonaccord.org/index.php?action=source&file=G/GA4GH/Demo/Geraldine_Graber_DE
+
+Only put in Verifiable credential what needs to be asserted against the BC.
+
+Define what is in and outside the credential.
 
 12:30 - Specifying with the DPV 
 
+
 12:45 - Discussion 
 
+
 12:50 - Actions for creating a Privacy Agreement for a smart privacy contract
+1. Repeat the template the privacy policy but focusing on code of conduct
+2. Tie and actual textual privacy policy --> what will populate privacy policy
+3. user can use Notice
+4. Actions for Mark--> Mark to WOrk on finishing schema inputs,Set up a meeting with Paul
+appendix - 29184 inputs for notifications -
+5. specifying with DPV (Harsh)
+6. what fields are needed to perform a proof against.
+7. Create a document Jan - Action - add to RFC - Best Practice as input 
+8. FAQ section to spec Hyperledger DLC - Lifecycle
+9. code of conduct monitored for re-identification - -- checking the entity status-- certification check -- validity box in the flow chart -- active credential state
+10. initial check - at engagement point is separate than valid check at point of consent
 
 
 **
