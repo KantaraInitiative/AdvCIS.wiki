@@ -16,6 +16,7 @@ ISO 27560 WD1- Comments take into consideration 29184 and inputs to 1.2 that nee
 
 ### Workstream 3: Mark, Harsh, Vitor
 CR -1.2 Extends CR 1.1 to include Notice Receipt
+
 CR -1.3  Notice Receipt for Explicit Consent
 
 for Kantara ISI, and then LC and then publication as updated specifications-  review aim to Launch July 1st, consistent with comments to 1.
