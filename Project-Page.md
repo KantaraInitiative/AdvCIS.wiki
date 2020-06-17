@@ -15,7 +15,7 @@ ISO WD1 27560 - Comments take into consideration 29184 and inputs to 1.2 that ne
 ### Worstream 2: Mark, Harsh, Vitor
 CR -1.2  Notice Receipt for Explicit Consent for Kantara ISI, and LC -  review aim to Launch July 1st, consistent with comments to 1.
 
-### Workstream 3: 
+### Workstream 3: tbd
 CR -1.2 and then 2.0 as input to DLC, and other groups
 
 
