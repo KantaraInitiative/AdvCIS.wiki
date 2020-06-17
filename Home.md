@@ -1,4 +1,6 @@
-Welcome to the AdvCIS Summer Project wiki!
+Welcome to the AdvCIS Summer Project Information!
+
+For the Kantara Summer Project - [Summer Project Wiki](https://kantarainitiative.org/confluence/pages/viewpage.action?pageId=129565634)
 
 
  5 milestones
