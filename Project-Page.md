@@ -6,7 +6,7 @@ List of participants
 
 ## Project Goals and Outcome
 
-Create Kantara Outputs as Kantara Publications, and as input for ther Organisations
+Create Kantara Outputs as Kantara Publications, and as input for other Organisations
 
 ### Workstream 1: ISO Liaison Members of AdvCIS
 ISO WD1 27560 - Comments take into consideration 29184 and inputs to 1.2 that need to be considered here. - Review & Submit Comments on - July 10th comments ready by July 3rd - Draft for 20th of June -
