@@ -22,6 +22,12 @@ Consent Lifecycle DLC  (see note)  Spec -
 DLC Extension from the SPC 
 ---> what fields needed to perform a proof against 
 ---> 
+Paul - The use case for the new implementation of the DLC. 
+- consent lifecycle extension input  - specifying tightness between notice and consent 
+- Data Payload 
+- Data Capture Structure - 
+- never put pay load in credential - 
+
 
 Code of Conduct
 --Inputs --> monitor in agreement - points at initation of process and at consent . runtime 
