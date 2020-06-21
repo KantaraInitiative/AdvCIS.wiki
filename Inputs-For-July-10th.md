@@ -4,18 +4,26 @@
 3. DPV Mapping of GA4GH
 4. OCA Module for ISO to GDPR (with DPV) to confirm with Vitor & Paul
 
-# Tasks
 
 
 
-To Do Section
-* update the Kantara - 
-* Hyperledger - check into their meeting - Anadia -
-* Hyperledger - RFC Admin - for July 10 - 
-* Map of the wiki
-* Map of Contributions and Output
-* Contributors 
-* Research Description
+
+Consent Lifecycle DLC  (see note)  Spec - 
+- Plan updates for the DLC specification
+
+DLC Extension from the SPC 
+---> what fields needed to perform a proof against 
+---> 
+
+Code of Conduct
+--Inputs --> monitor in agreement - points at initation of process and at consent . runtime 
+
+- Pan the Privacy Agreement Requirements  
+---> CR v1.2
+---> DPV Appendix
+---> 
+ 
+
 
 
 
