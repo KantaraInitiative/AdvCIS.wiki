@@ -1,5 +1,12 @@
 
 
+Meeting 21 June
+
+- Task - arch of the Summer Project: 
+
+
+**
+
 Required Inputs and Task Descriptions for Digital Ledger Consent Lifecycle Reference Implementation 
 1. CR 1.2 Field updates for Explicit Consent Type - with supporting appendices for DLC
 2. Privacy Agreement Template for Specifying a Consent Directive for Gnomic Research 
