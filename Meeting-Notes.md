@@ -129,3 +129,8 @@ Other Items
 - calendar - schedule - 
 - action items from 14 June
 
+
+To Do Section
+
+* Hyperledger - check into their meeting - Anadia -
+* Hyperledger - RFC Admin - for July 10 -
