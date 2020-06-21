@@ -119,3 +119,13 @@ Post - Kantara Summer Project Wiki Page  and send email to the W3C DPV list 
 July 15 - Summer Project Mixer -  
 Aug - 15 - presenting an updated version of the DLC reference Implementation - representing the summer project - with a lot of room to get organised,  once we have a shared reference implementation,  supporting a technical work group and decentralised agenda amongst different efforts
 
+Meeting Notes 19 of June
+
+priority list of todo admin
+
+Task List and Description for Inputs for the Summer project to get a extension contribution 
+
+Other Items
+- calendar - schedule - 
+- action items from 14 June
+
