@@ -72,6 +72,21 @@ appendix - 29184 inputs for notifications -
 
 **
 
+Summer Plan Outline-- Create Schedule with these dates 
+
+Kick-Off - Wed 10th of June
+Tasks:ask for all the inputs for the DLC project to be provided by July 10th
+invite for Support for Mapping the GA4GH with the DPV from the W3C  -  for the hardest use case in consent - medical consent for genetic research and the human genome. 
+Part 1: Now - July 10th - inputs Please:  requesting all inputs and draft - (finish that spec work people's) 
+utilising the DPV to map the GA4GH, categories and requirements for decentralised human personal data control vocabulary, that is machine readable 
+utilising the CR v1.2 (draft) and appendices to be able to generate a consent receipt that usable as an international notice and consent token. 
+utilising the Human Colossus/Decentralised Semantics: OCA, to utilise the Appendix DPVA for the CR v1.1 to produce the  'Unified Personal Data Control Vocabulary' with Prose
+Providing a return input back to the W3C DPV, to support the unified data control vocabulary (for decentralised semantics)
+ - demonstrating in
+
+
+****
+
 ## Wed 10th of June, 2020
 
 Sal Discussed IPR and setup this project space and the process for this project to be presented to ISI WG and LC 
