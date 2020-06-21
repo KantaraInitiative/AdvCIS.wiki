@@ -1,4 +1,5 @@
-# Deliverables and Input
+# Deliverables and Inputs from AdvCIS - Notice and Consent Project over summer to complete inputs for Summer Project and generated DLC extension for current Roadmap
+
 ## Project Members
 
 List of participants
