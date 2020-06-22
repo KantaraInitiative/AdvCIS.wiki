@@ -15,11 +15,12 @@ A multi-community collaborative project at the apex of data privacy transparency
 Research question: Would a DLC reference implementation provide the same (better or worse) level of explicit consent and permission as the existing GA4GH federated model with DUO?
 
 ## Participant Objectives  (expected outputs/benefits) 
-1. Kantara Notice & Consent Project: Digital Ledger Consent Extension for Consent record information structure
+1. Kantara Notice & Consent Project: Digital Ledger Consent Extension for Consent record information structure 
+2. OpenConsentGroup = Privacy Agreement - creates a object for common accord.
 2. W3C DPV - Genomic consent categories to W3C DPV CG
 3. ToiP- Decentralised Semantics WG - Conditions for DLC consent -  a catalog of conditions
 4. Hyperledger Aries: DLC RFC - 
-5. Common Accord -  Privacy Agreement 
+5. Common Accord -   
 6. UBC - Research Implementation 
 
 ## Participant Inputs by July 15
